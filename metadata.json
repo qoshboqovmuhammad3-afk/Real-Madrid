@@ -1,0 +1,6 @@
+{
+  "name": "Penalti Arena",
+  "description": "Futbol Telegram kanali uchun penalti tepish mini o‘yini — burama zarbalar, darvozabon dueli va rekordlarni ulashish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
